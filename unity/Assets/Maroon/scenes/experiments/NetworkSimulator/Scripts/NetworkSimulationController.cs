@@ -153,20 +153,16 @@ namespace Maroon.ComputerScience.NetworkSimulator {
             }
         }
 
-        public void LoadPreset(int index) {
-            if(index == 0) {
-                return;
-            }
+        public void LoadPreset(NetworkPreset preset) {
             ClearNetwork();
-            var preset = NetworkPresets.Presets[index - 1];
             foreach(var device in preset.Devices) {
                 var instance = Instantiate(devicePrefabs[(int)device.Type], networkArea.transform);
-                instance.transform.localPosition = device.Position;
+                instance.transform.localPosition = new Vector3(device.Position.x, -0.085f, device.Position.y);
                 instance.PresetInitialize(networkArea);
                 networkDevices.Add(instance);
             }
             foreach(var connection in preset.Cables) {
-                addCableScript.AddCable(networkDevices[connection.Item1], networkDevices[connection.Item2]);
+                addCableScript.AddCable(networkDevices[connection.x], networkDevices[connection.y]);
             }
             UpdateAddressTables();
         }
