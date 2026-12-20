@@ -4,7 +4,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace Maroon.NetworkSimulator.NetworkDevices {
+namespace Maroon.ComputerScience.NetworkSimulator.NetworkDevices {
     public class ComputerUI : MonoBehaviour {
         [SerializeField]
         private TextMeshProUGUI ipAddress;

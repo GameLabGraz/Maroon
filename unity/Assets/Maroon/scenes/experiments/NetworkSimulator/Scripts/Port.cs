@@ -1,6 +1,6 @@
 ﻿using UnityEngine;
 
-namespace Maroon.NetworkSimulator {
+namespace Maroon.ComputerScience.NetworkSimulator {
     public class Port : MonoBehaviour {
         [SerializeField]
         private NetworkDevice Device;

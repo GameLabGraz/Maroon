@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Maroon.NetworkSimulator {
+namespace Maroon.ComputerScience.NetworkSimulator {
     public class ConnectableMarker : MonoBehaviour {
         [SerializeField]
         private Color green;

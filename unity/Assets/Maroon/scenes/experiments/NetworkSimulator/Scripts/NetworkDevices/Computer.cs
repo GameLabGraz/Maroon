@@ -4,7 +4,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-namespace Maroon.NetworkSimulator.NetworkDevices {
+namespace Maroon.ComputerScience.NetworkSimulator.NetworkDevices {
     public class Computer : NetworkDevice {
         [SerializeField]
         private ComputerUI ui;

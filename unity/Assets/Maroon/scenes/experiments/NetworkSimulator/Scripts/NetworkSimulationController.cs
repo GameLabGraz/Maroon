@@ -1,10 +1,10 @@
 ﻿using GEAR.Localization;
-using Maroon.NetworkSimulator.NetworkDevices;
+using Maroon.ComputerScience.NetworkSimulator.NetworkDevices;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-namespace Maroon.NetworkSimulator {
+namespace Maroon.ComputerScience.NetworkSimulator {
     public class NetworkSimulationController : MonoBehaviour {
         private static NetworkSimulationController instance;
         public static NetworkSimulationController Instance {

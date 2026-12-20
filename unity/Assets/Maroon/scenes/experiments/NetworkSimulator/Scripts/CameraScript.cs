@@ -1,7 +1,7 @@
 using TMPro;
 using UnityEngine;
 
-namespace Maroon.NetworkSimulator {
+namespace Maroon.ComputerScience.NetworkSimulator {
     public class CameraScript : MonoBehaviour {
 
         enum CameraMode {

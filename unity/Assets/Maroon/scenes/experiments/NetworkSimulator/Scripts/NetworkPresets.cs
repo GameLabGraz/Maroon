@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Maroon.NetworkSimulator {
+namespace Maroon.ComputerScience.NetworkSimulator {
     public static class NetworkPresets {
         public static Preset[] Presets = new[] {
             new Preset(

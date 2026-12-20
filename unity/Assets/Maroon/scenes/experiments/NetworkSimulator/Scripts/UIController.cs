@@ -1,11 +1,11 @@
-using Maroon.NetworkSimulator.NetworkDevices;
+using Maroon.ComputerScience.NetworkSimulator.NetworkDevices;
 using Maroon.UI;
 using System;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
-namespace Maroon.NetworkSimulator {
+namespace Maroon.ComputerScience.NetworkSimulator {
     public class UIController : MonoBehaviour {
         private static UIController instance;
         public static UIController Instance {

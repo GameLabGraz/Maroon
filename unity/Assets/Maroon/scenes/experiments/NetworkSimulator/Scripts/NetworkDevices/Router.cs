@@ -3,7 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace Maroon.NetworkSimulator.NetworkDevices {
+namespace Maroon.ComputerScience.NetworkSimulator.NetworkDevices {
     public class Router : NetworkDevice {
         public IPAddress IPAddress;
         public MACAddress[] MACAddress;

@@ -2,7 +2,7 @@
 using System.Linq;
 using UnityEngine;
 
-namespace Maroon.NetworkSimulator {
+namespace Maroon.ComputerScience.NetworkSimulator {
     public class Cable : MonoBehaviour {
         private Port device1;
         private Port device2;

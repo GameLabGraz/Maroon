@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Maroon.NetworkSimulator {
+namespace Maroon.ComputerScience.NetworkSimulator {
     public class Packet {
         public int HopCount = 8;
         public readonly Color Color;

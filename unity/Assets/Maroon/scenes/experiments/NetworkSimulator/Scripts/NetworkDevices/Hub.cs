@@ -1,7 +1,7 @@
 ﻿using GEAR.Localization;
 using System.Linq;
 
-namespace Maroon.NetworkSimulator.NetworkDevices {
+namespace Maroon.ComputerScience.NetworkSimulator.NetworkDevices {
     public class Hub : NetworkDevice {
         public override string GetName() => "Hub";
         public override string GetButtonText() => LanguageManager.Instance.GetString("HubButton");

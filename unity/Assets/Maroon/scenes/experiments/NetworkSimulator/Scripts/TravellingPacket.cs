@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Maroon.NetworkSimulator {
+namespace Maroon.ComputerScience.NetworkSimulator {
     public class TravellingPacket : MonoBehaviour {
 
         public Packet Packet { get; private set; }

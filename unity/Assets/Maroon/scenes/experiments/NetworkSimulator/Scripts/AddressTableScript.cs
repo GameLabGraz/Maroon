@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-namespace Maroon.NetworkSimulator {
+namespace Maroon.ComputerScience.NetworkSimulator {
     public class AddressTableScript : MonoBehaviour {
         [SerializeField]
         private AddressTableRow rowPrefab;

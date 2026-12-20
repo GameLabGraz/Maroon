@@ -1,7 +1,7 @@
 using TMPro;
 using UnityEngine;
 
-namespace Maroon.NetworkSimulator {
+namespace Maroon.ComputerScience.NetworkSimulator {
     public class InsidePacket : MonoBehaviour {
         [SerializeField]
         private TextMeshPro macAddress;

@@ -1,6 +1,6 @@
 using System;
 
-namespace Maroon.NetworkSimulator {
+namespace Maroon.ComputerScience.NetworkSimulator {
     public readonly struct IPAddress : IEquatable<IPAddress> {
         private readonly string value;
 

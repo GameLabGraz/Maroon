@@ -1,5 +1,5 @@
 using GEAR.Localization;
-using Maroon.NetworkSimulator.NetworkDevices;
+using Maroon.ComputerScience.NetworkSimulator.NetworkDevices;
 using Maroon.UI;
 using System;
 using System.Collections;
@@ -7,7 +7,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-namespace Maroon.NetworkSimulator {
+namespace Maroon.ComputerScience.NetworkSimulator {
     public abstract class NetworkDevice : MonoBehaviour {
         public enum DeviceType { Hub, Switch, Router, Computer }
         [SerializeField]

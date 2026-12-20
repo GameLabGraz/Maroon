@@ -3,7 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace Maroon.NetworkSimulator.NetworkDevices {
+namespace Maroon.ComputerScience.NetworkSimulator.NetworkDevices {
     public class Switch : NetworkDevice {
         private readonly Dictionary<MACAddress, AddressTableEntry<int>> macAddressTable = new Dictionary<MACAddress, AddressTableEntry<int>>();
         public override string GetName() => "Switch";

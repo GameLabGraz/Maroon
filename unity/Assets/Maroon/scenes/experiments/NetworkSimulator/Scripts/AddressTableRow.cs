@@ -1,7 +1,7 @@
 using TMPro;
 using UnityEngine;
 
-namespace Maroon.NetworkSimulator {
+namespace Maroon.ComputerScience.NetworkSimulator {
     public class AddressTableRow : MonoBehaviour {
         [SerializeField]
         private TextMeshProUGUI text1;
