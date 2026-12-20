@@ -33,7 +33,7 @@ namespace Maroon.ComputerScience.NetworkSimulator {
         private Color selectionObjectColor;
         private AddCableScript addCableScript;
         protected Computer addAddressInitiator = null;
-        private readonly Queue<(Packet, Port)> packetQueue = new Queue<(Packet, Port)>();
+        protected readonly Queue<(Packet, Port)> packetQueue = new Queue<(Packet, Port)>();
         private bool isProcessingQueue = false;
         public bool IsInside { get; set; } = false;
 

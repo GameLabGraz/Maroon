@@ -17,21 +17,9 @@ namespace Maroon.ComputerScience.NetworkSimulator.NetworkDevices {
         public MACAddress MACAddress;
         private readonly Dictionary<IPAddress, AddressTableEntry<MACAddress>> arpTable = new Dictionary<IPAddress, AddressTableEntry<MACAddress>>();
         private readonly Dictionary<IPAddress, AddressTableEntry<IPAddress>> routingTable = new Dictionary<IPAddress, AddressTableEntry<IPAddress>>();
-        private readonly Queue<Packet> sendQueue = new Queue<Packet>();
-        private bool isProcessingSendQueue = false;
         public override string GetName() => "Computer";
         public override string GetButtonText() => LanguageManager.Instance.GetString("ComputerButton");
         public override DeviceType GetDeviceType() => DeviceType.Computer;
-
-        void Update() {
-            if(!SimulationController.Instance.SimulationRunning) {
-                return;
-            }
-            if(!isProcessingSendQueue && sendQueue.Any()) {
-                isProcessingSendQueue = true;
-                StartCoroutine(ProcessSendQueue());
-            }
-        }
 
         public void Hide() {
             screen.SetActive(false);
@@ -48,6 +36,7 @@ namespace Maroon.ComputerScience.NetworkSimulator.NetworkDevices {
             }
         }
         protected override void ProcessPacket(Packet packet, Port receiver) {
+            Ports[0].SendPacket(packet);
         }
         public override int GetDestinationPortIndex(Packet packet) {
             return 0;
@@ -61,16 +50,7 @@ namespace Maroon.ComputerScience.NetworkSimulator.NetworkDevices {
             else {
                 destination = arpTable[destinationIPAddress].Value;
             }
-            sendQueue.Enqueue(new Packet(IPAddress, destinationIPAddress, MACAddress, destination, message));
-        }
-
-        private IEnumerator ProcessSendQueue() {
-            while(sendQueue.Any()) {
-                var packet = sendQueue.Dequeue();
-                Ports[0].SendPacket(packet);
-                yield return new WaitForSeconds(0.25f);
-            }
-            isProcessingSendQueue = false;
+            packetQueue.Enqueue((new Packet(IPAddress, destinationIPAddress, MACAddress, destination, message), null));
         }
 
         protected override void OnAddedToNetwork() {
