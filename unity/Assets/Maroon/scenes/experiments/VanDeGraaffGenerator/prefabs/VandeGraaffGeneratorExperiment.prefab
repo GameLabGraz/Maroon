@@ -40,9 +40,8 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4174859224572615557}
   m_Enabled: 1
-  serializedVersion: 10
+  serializedVersion: 11
   m_Type: 2
-  m_Shape: 0
   m_Color: {r: 1, g: 0, b: 0, a: 1}
   m_Intensity: 0.4
   m_Range: 1.33
@@ -89,11 +88,15 @@ Light:
   m_BounceIntensity: 0
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_BoundingSphereOverride: {x: 0, y: -0.0000000048434927, z: NaN, w: NaN}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
   m_ShadowRadius: 0
   m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
 --- !u!1 &4174902023802184073
 GameObject:
   m_ObjectHideFlags: 0
@@ -124,8 +127,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4174902023802184073}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.38925272, y: 0.3892526, z: 0.59032404, w: 0.590324}
-  m_LocalPosition: {x: -0.15757084, y: 0.1818, z: 0.36765623}
+  m_LocalRotation: {x: 0.47658584, y: 0.2754999, z: 0.7227727, w: 0.41781032}
+  m_LocalPosition: {x: -0.13677526, y: -0.016766071, z: 0.31913507}
   m_LocalScale: {x: 0.005, y: 0.8, z: 0.05}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -178,6 +181,9 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 4294967295
   m_RendererPriority: 0
   m_Materials:
@@ -237,13 +243,13 @@ HingeJoint:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4174902023802184073}
+  serializedVersion: 3
   m_ConnectedBody: {fileID: 4122250831610298227}
   m_ConnectedArticulationBody: {fileID: 0}
   m_Anchor: {x: 0, y: -0.5, z: 0}
   m_Axis: {x: 0, y: 0, z: 1}
   m_AutoConfigureConnectedAnchor: 1
   m_ConnectedAnchor: {x: 0.000031789146, y: 0.5150021, z: 0.000007947287}
-  serializedVersion: 2
   m_UseSpring: 0
   m_Spring:
     spring: 0
@@ -287,8 +293,8 @@ MonoBehaviour:
     alwaysSendValueChangedEvent: 1
     allowSystemChange: 1
     _value: 0
-    minValue: 0
-    maxValue: 0
+    minValue: -1
+    maxValue: 1
     onValueChanged:
       m_PersistentCalls:
         m_Calls: []
@@ -297,6 +303,7 @@ MonoBehaviour:
         m_Calls: []
   enableForces: 1
   forceFactor: 1
+  StrengthMultiplicationFactor: 1
 --- !u!1 &4174929780906890359
 GameObject:
   m_ObjectHideFlags: 0
@@ -355,6 +362,9 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 4294967295
   m_RendererPriority: 0
   m_Materials:
@@ -446,9 +456,16 @@ MonoBehaviour:
   lineSegmentLength: 0.1
   originOffset: {x: 0, y: 0, z: 0}
   fixClosingAngle: 15
+  StartDrawing:
+    m_PersistentCalls:
+      m_Calls: []
   _lineWidth: 0.04
   fieldStrengthFactor: 10000
   invertDirection: 0
+  minLineSegmentLength: 0.005
+  maxLineSegmentLength: 0.1
+  maxLineSegmentAngleChangeForLengthAdjustment: 10
+  lineSegmentLengthAdjustmentExponent: 3
 --- !u!114 &4174939069573609260
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -493,8 +510,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4174956751936883059}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.65270364, y: 0.65270317, z: -0.2719894, w: -0.27198952}
-  m_LocalPosition: {x: 0.28163242, y: 0.15499997, z: -0.28404474}
+  m_LocalRotation: {x: 0.79442847, y: 0.47001046, z: -0.33108586, w: -0.19584642}
+  m_LocalPosition: {x: 0.24880934, y: -0.032256365, z: -0.25093067}
   m_LocalScale: {x: 0.004999998, y: 0.7999999, z: 0.05}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -547,6 +564,9 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 4294967295
   m_RendererPriority: 0
   m_Materials:
@@ -606,13 +626,13 @@ HingeJoint:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4174956751936883059}
+  serializedVersion: 3
   m_ConnectedBody: {fileID: 4122250831610298227}
   m_ConnectedArticulationBody: {fileID: 0}
   m_Anchor: {x: 0, y: -0.5, z: 0}
   m_Axis: {x: 0, y: 0, z: 1}
   m_AutoConfigureConnectedAnchor: 1
   m_ConnectedAnchor: {x: -0.00007947287, y: 0.06833673, z: 0.000007947287}
-  serializedVersion: 2
   m_UseSpring: 0
   m_Spring:
     spring: 0
@@ -656,8 +676,8 @@ MonoBehaviour:
     alwaysSendValueChangedEvent: 1
     allowSystemChange: 1
     _value: 0
-    minValue: 0
-    maxValue: 0
+    minValue: -1
+    maxValue: 1
     onValueChanged:
       m_PersistentCalls:
         m_Calls: []
@@ -666,6 +686,7 @@ MonoBehaviour:
         m_Calls: []
   enableForces: 1
   forceFactor: 1
+  StrengthMultiplicationFactor: 1
 --- !u!1 &4174971648926916335
 GameObject:
   m_ObjectHideFlags: 0
@@ -696,8 +717,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4174971648926916335}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.6538567, y: 0.6538567, z: 0.26920578, w: 0.26920468}
-  m_LocalPosition: {x: 0.28404522, y: 0.15499997, z: 0.28163528}
+  m_LocalRotation: {x: 0.7956587, y: 0.4711997, z: 0.327488, w: 0.19403549}
+  m_LocalPosition: {x: 0.25080037, y: -0.032593846, z: 0.24869776}
   m_LocalScale: {x: 0.005, y: 0.8, z: 0.05}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -750,6 +771,9 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 4294967295
   m_RendererPriority: 0
   m_Materials:
@@ -809,13 +833,13 @@ HingeJoint:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4174971648926916335}
+  serializedVersion: 3
   m_ConnectedBody: {fileID: 4122250831610298227}
   m_ConnectedArticulationBody: {fileID: 0}
   m_Anchor: {x: 0, y: -0.5, z: 0}
   m_Axis: {x: 0, y: 0, z: 1}
   m_AutoConfigureConnectedAnchor: 1
   m_ConnectedAnchor: {x: -0.000007947287, y: 0.06833673, z: 0.000007947287}
-  serializedVersion: 2
   m_UseSpring: 0
   m_Spring:
     spring: 0
@@ -859,8 +883,8 @@ MonoBehaviour:
     alwaysSendValueChangedEvent: 1
     allowSystemChange: 1
     _value: 0
-    minValue: 0
-    maxValue: 0
+    minValue: -1
+    maxValue: 1
     onValueChanged:
       m_PersistentCalls:
         m_Calls: []
@@ -869,6 +893,7 @@ MonoBehaviour:
         m_Calls: []
   enableForces: 1
   forceFactor: 1
+  StrengthMultiplicationFactor: 1
 --- !u!1 &4174986216521710947
 GameObject:
   m_ObjectHideFlags: 0
@@ -940,9 +965,8 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4174999898199723203}
   m_Enabled: 1
-  serializedVersion: 10
+  serializedVersion: 11
   m_Type: 2
-  m_Shape: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 2
   m_Range: 0
@@ -989,11 +1013,16 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_BoundingSphereOverride: {x: 3.952679e+10, y: 1.1123156e+34, z: -2.6254634e+27,
+    w: 4.575132e+16}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
   m_ShadowRadius: 0
   m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
 --- !u!1 &4175069832928632437
 GameObject:
   m_ObjectHideFlags: 0
@@ -1024,8 +1053,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175069832928632437}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.13519539, y: 0.13519394, z: 0.69406235, w: 0.6940621}
-  m_LocalPosition: {x: -0.37075543, y: 0.1298, z: 0.15013361}
+  m_LocalRotation: {x: 0.1631736, y: 0.09965141, z: 0.83768135, w: 0.5115995}
+  m_LocalPosition: {x: -0.33114314, y: -0.04999149, z: 0.13409209}
   m_LocalScale: {x: 0.005, y: 0.8000002, z: 0.050000004}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1078,6 +1107,9 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 4294967295
   m_RendererPriority: 0
   m_Materials:
@@ -1137,13 +1169,13 @@ HingeJoint:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175069832928632437}
+  serializedVersion: 3
   m_ConnectedBody: {fileID: 4122250831610298227}
   m_ConnectedArticulationBody: {fileID: 0}
   m_Anchor: {x: 0, y: -0.5, z: 0}
   m_Axis: {x: 0, y: 0, z: 1}
   m_AutoConfigureConnectedAnchor: 1
   m_ConnectedAnchor: {x: 0.000015894573, y: -0.35165948, z: 0.000007947287}
-  serializedVersion: 2
   m_UseSpring: 0
   m_Spring:
     spring: 0
@@ -1187,8 +1219,8 @@ MonoBehaviour:
     alwaysSendValueChangedEvent: 1
     allowSystemChange: 1
     _value: 0
-    minValue: 0
-    maxValue: 0
+    minValue: -1
+    maxValue: 1
     onValueChanged:
       m_PersistentCalls:
         m_Calls: []
@@ -1197,6 +1229,7 @@ MonoBehaviour:
         m_Calls: []
   enableForces: 1
   forceFactor: 1
+  StrengthMultiplicationFactor: 1
 --- !u!1 &4175083831577208519
 GameObject:
   m_ObjectHideFlags: 0
@@ -1259,6 +1292,7 @@ MonoBehaviour:
         m_Calls: []
   enableForces: 0
   forceFactor: 0.5
+  StrengthMultiplicationFactor: 1
 --- !u!135 &4175083831577208517
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -1310,14 +1344,14 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175096670049449199}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.70710695, y: -0.7071066, z: -0.00000011520229, w: 0.00000011520235}
-  m_LocalPosition: {x: 0.4000001, y: 0.20700002, z: 0}
+  m_LocalRotation: {x: -0.8740102, y: -0.48590553, z: 0.0010516924, w: -0.0009408857}
+  m_LocalPosition: {x: 0.3439064, y: 0.0028039217, z: 0.00000023841858}
   m_LocalScale: {x: 0.004999999, y: 0.79999995, z: 0.05}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4176083183701616075}
   m_Father: {fileID: 4171793128950942543}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 179.847, y: 0.052993774, z: -58.143982}
 --- !u!33 &4144299448079787875
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -1364,6 +1398,9 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 4294967295
   m_RendererPriority: 0
   m_Materials:
@@ -1423,13 +1460,13 @@ HingeJoint:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175096670049449199}
+  serializedVersion: 3
   m_ConnectedBody: {fileID: 4122250831610298227}
   m_ConnectedArticulationBody: {fileID: 0}
   m_Anchor: {x: 0, y: -0.5, z: 0}
   m_Axis: {x: 0, y: 0, z: 1}
   m_AutoConfigureConnectedAnchor: 1
   m_ConnectedAnchor: {x: 0.000007947287, y: 0.9350062, z: 0.000007947287}
-  serializedVersion: 2
   m_UseSpring: 0
   m_Spring:
     spring: 0
@@ -1473,8 +1510,8 @@ MonoBehaviour:
     alwaysSendValueChangedEvent: 1
     allowSystemChange: 1
     _value: 0
-    minValue: 0
-    maxValue: 0
+    minValue: -1
+    maxValue: 1
     onValueChanged:
       m_PersistentCalls:
         m_Calls: []
@@ -1483,6 +1520,7 @@ MonoBehaviour:
         m_Calls: []
   enableForces: 1
   forceFactor: 1
+  StrengthMultiplicationFactor: 1
 --- !u!1 &4175097671514011907
 GameObject:
   m_ObjectHideFlags: 0
@@ -1513,8 +1551,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175097671514011907}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.5000001, y: 0.5, z: 0.5, w: 0.49999994}
-  m_LocalPosition: {x: 0, y: 0.207, z: 0.4}
+  m_LocalRotation: {x: 0.61209977, y: 0.35403168, z: 0.6120903, w: 0.3540353}
+  m_LocalPosition: {x: -0.00000166893, y: -0.0093051195, z: 0.33777416}
   m_LocalScale: {x: 0.005, y: 0.8, z: 0.05}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1567,6 +1605,9 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 4294967295
   m_RendererPriority: 0
   m_Materials:
@@ -1626,13 +1667,13 @@ HingeJoint:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175097671514011907}
+  serializedVersion: 3
   m_ConnectedBody: {fileID: 4122250831610298227}
   m_ConnectedArticulationBody: {fileID: 0}
   m_Anchor: {x: 0, y: -0.5, z: 0}
   m_Axis: {x: 0, y: 0, z: 1}
   m_AutoConfigureConnectedAnchor: 1
   m_ConnectedAnchor: {x: 0, y: 0.9349983, z: 0.000007947287}
-  serializedVersion: 2
   m_UseSpring: 0
   m_Spring:
     spring: 0
@@ -1676,8 +1717,8 @@ MonoBehaviour:
     alwaysSendValueChangedEvent: 1
     allowSystemChange: 1
     _value: 0
-    minValue: 0
-    maxValue: 0
+    minValue: -1
+    maxValue: 1
     onValueChanged:
       m_PersistentCalls:
         m_Calls: []
@@ -1686,6 +1727,7 @@ MonoBehaviour:
         m_Calls: []
   enableForces: 1
   forceFactor: 1
+  StrengthMultiplicationFactor: 1
 --- !u!1 &4175150384744776869
 GameObject:
   m_ObjectHideFlags: 0
@@ -1771,7 +1813,7 @@ Rigidbody:
   m_UseGravity: 0
   m_IsKinematic: 1
   m_Interpolate: 0
-  m_Constraints: 0
+  m_Constraints: 126
   m_CollisionDetection: 0
 --- !u!114 &4175150384744776868
 MonoBehaviour:
@@ -1818,7 +1860,8 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: 03e3bd08a6e70684dbe299a3e185fdd2, type: 3}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 03e3bd08a6e70684dbe299a3e185fdd2, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 0.18
   m_Pitch: 1
@@ -1934,8 +1977,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175154942337723717}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.59032416, y: -0.59032404, z: 0.38925254, w: 0.38925248}
-  m_LocalPosition: {x: 0.15757084, y: 0.1818, z: -0.36766195}
+  m_LocalRotation: {x: -0.72316366, y: -0.41713113, z: 0.4768474, w: 0.27505022}
+  m_LocalPosition: {x: 0.13691568, y: -0.016103745, z: -0.31946695}
   m_LocalScale: {x: 0.005, y: 0.8, z: 0.05}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1988,6 +2031,9 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 4294967295
   m_RendererPriority: 0
   m_Materials:
@@ -2047,13 +2093,13 @@ HingeJoint:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175154942337723717}
+  serializedVersion: 3
   m_ConnectedBody: {fileID: 4122250831610298227}
   m_ConnectedArticulationBody: {fileID: 0}
   m_Anchor: {x: 0, y: -0.5, z: 0}
   m_Axis: {x: 0, y: 0, z: 1}
   m_AutoConfigureConnectedAnchor: 1
   m_ConnectedAnchor: {x: -0.000039736435, y: 0.5150021, z: -0.00020662945}
-  serializedVersion: 2
   m_UseSpring: 0
   m_Spring:
     spring: 0
@@ -2097,8 +2143,8 @@ MonoBehaviour:
     alwaysSendValueChangedEvent: 1
     allowSystemChange: 1
     _value: 0
-    minValue: 0
-    maxValue: 0
+    minValue: -1
+    maxValue: 1
     onValueChanged:
       m_PersistentCalls:
         m_Calls: []
@@ -2107,6 +2153,7 @@ MonoBehaviour:
         m_Calls: []
   enableForces: 1
   forceFactor: 1
+  StrengthMultiplicationFactor: 1
 --- !u!1 &4175155269766489751
 GameObject:
   m_ObjectHideFlags: 0
@@ -2173,9 +2220,16 @@ MonoBehaviour:
   lineSegmentLength: 0.1
   originOffset: {x: 0, y: 0, z: 0}
   fixClosingAngle: 15
+  StartDrawing:
+    m_PersistentCalls:
+      m_Calls: []
   _lineWidth: 0.04
   fieldStrengthFactor: 10000
   invertDirection: 0
+  minLineSegmentLength: 0.005
+  maxLineSegmentLength: 0.1
+  maxLineSegmentAngleChangeForLengthAdjustment: 10
+  lineSegmentLengthAdjustmentExponent: 3
 --- !u!114 &4175155269766489748
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2256,9 +2310,16 @@ MonoBehaviour:
   lineSegmentLength: 0.1
   originOffset: {x: 0, y: 0, z: 0}
   fixClosingAngle: 15
+  StartDrawing:
+    m_PersistentCalls:
+      m_Calls: []
   _lineWidth: 0.04
   fieldStrengthFactor: 10000
   invertDirection: 0
+  minLineSegmentLength: 0.005
+  maxLineSegmentLength: 0.1
+  maxLineSegmentAngleChangeForLengthAdjustment: 10
+  lineSegmentLengthAdjustmentExponent: 3
 --- !u!114 &4175164280473188062
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2313,9 +2374,8 @@ Light:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175167915704685339}
   m_Enabled: 1
-  serializedVersion: 10
+  serializedVersion: 11
   m_Type: 2
-  m_Shape: 0
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 2
   m_Range: 0
@@ -2362,11 +2422,15 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_BoundingSphereOverride: {x: 2.84e-43, y: -2.3231362e+30, z: -1.099609e-25, w: 4.87736e+22}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
   m_ShadowRadius: 0
   m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
 --- !u!1 &4175179027204494521
 GameObject:
   m_ObjectHideFlags: 0
@@ -2433,9 +2497,16 @@ MonoBehaviour:
   lineSegmentLength: 0.1
   originOffset: {x: 0, y: 0, z: 0}
   fixClosingAngle: 15
+  StartDrawing:
+    m_PersistentCalls:
+      m_Calls: []
   _lineWidth: 0.04
   fieldStrengthFactor: 10000
   invertDirection: 0
+  minLineSegmentLength: 0.005
+  maxLineSegmentLength: 0.1
+  maxLineSegmentAngleChangeForLengthAdjustment: 10
+  lineSegmentLengthAdjustmentExponent: 3
 --- !u!114 &4175179027204494526
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2533,6 +2604,9 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 4294967295
   m_RendererPriority: 0
   m_Materials:
@@ -2651,9 +2725,16 @@ MonoBehaviour:
   lineSegmentLength: 0.1
   originOffset: {x: 0, y: 0, z: 0}
   fixClosingAngle: 15
+  StartDrawing:
+    m_PersistentCalls:
+      m_Calls: []
   _lineWidth: 0.04
   fieldStrengthFactor: 10000
   invertDirection: 0
+  minLineSegmentLength: 0.005
+  maxLineSegmentLength: 0.1
+  maxLineSegmentAngleChangeForLengthAdjustment: 10
+  lineSegmentLengthAdjustmentExponent: 3
 --- !u!114 &4175237838357150134
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2698,8 +2779,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175248433784293527}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.27198973, y: 0.27198914, z: 0.6527036, w: 0.65270334}
-  m_LocalPosition: {x: -0.28163433, y: 0.15499997, z: 0.28404617}
+  m_LocalRotation: {x: 0.33089998, y: 0.19602576, z: 0.79426336, w: 0.47034553}
+  m_LocalPosition: {x: -0.24868178, y: -0.032571554, z: 0.25083244}
   m_LocalScale: {x: 0.004999999, y: 0.79999995, z: 0.05}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2752,6 +2833,9 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 4294967295
   m_RendererPriority: 0
   m_Materials:
@@ -2811,13 +2895,13 @@ HingeJoint:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175248433784293527}
+  serializedVersion: 3
   m_ConnectedBody: {fileID: 4122250831610298227}
   m_ConnectedArticulationBody: {fileID: 0}
   m_Anchor: {x: 0, y: -0.5, z: 0}
   m_Axis: {x: 0, y: 0, z: 1}
   m_AutoConfigureConnectedAnchor: 1
   m_ConnectedAnchor: {x: 0.000015894573, y: 0.06833673, z: 0.000007947287}
-  serializedVersion: 2
   m_UseSpring: 0
   m_Spring:
     spring: 0
@@ -2861,8 +2945,8 @@ MonoBehaviour:
     alwaysSendValueChangedEvent: 1
     allowSystemChange: 1
     _value: 0
-    minValue: 0
-    maxValue: 0
+    minValue: -1
+    maxValue: 1
     onValueChanged:
       m_PersistentCalls:
         m_Calls: []
@@ -2871,6 +2955,7 @@ MonoBehaviour:
         m_Calls: []
   enableForces: 1
   forceFactor: 1
+  StrengthMultiplicationFactor: 1
 --- !u!1 &4175275207150644991
 GameObject:
   m_ObjectHideFlags: 0
@@ -2901,8 +2986,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175275207150644991}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.6940625, y: 0.694062, z: -0.13519432, w: -0.13519518}
-  m_LocalPosition: {x: 0.3707533, y: 0.1298, z: -0.1501317}
+  m_LocalRotation: {x: 0.83930695, y: 0.5089278, z: -0.16349015, w: -0.09913228}
+  m_LocalPosition: {x: 0.33218718, y: -0.047697425, z: -0.13451457}
   m_LocalScale: {x: 0.004999998, y: 0.79999983, z: 0.050000004}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2955,6 +3040,9 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 4294967295
   m_RendererPriority: 0
   m_Materials:
@@ -3014,13 +3102,13 @@ HingeJoint:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175275207150644991}
+  serializedVersion: 3
   m_ConnectedBody: {fileID: 4122250831610298227}
   m_ConnectedArticulationBody: {fileID: 0}
   m_Anchor: {x: 0, y: -0.5, z: 0}
   m_Axis: {x: 0, y: 0, z: 1}
   m_AutoConfigureConnectedAnchor: 1
   m_ConnectedAnchor: {x: -0.00007947287, y: -0.35166743, z: 0.00007549922}
-  serializedVersion: 2
   m_UseSpring: 0
   m_Spring:
     spring: 0
@@ -3064,8 +3152,8 @@ MonoBehaviour:
     alwaysSendValueChangedEvent: 1
     allowSystemChange: 1
     _value: 0
-    minValue: 0
-    maxValue: 0
+    minValue: -1
+    maxValue: 1
     onValueChanged:
       m_PersistentCalls:
         m_Calls: []
@@ -3074,6 +3162,7 @@ MonoBehaviour:
         m_Calls: []
   enableForces: 1
   forceFactor: 1
+  StrengthMultiplicationFactor: 1
 --- !u!1 &4175283248744339003
 GameObject:
   m_ObjectHideFlags: 0
@@ -3104,8 +3193,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175283248744339003}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.26920497, y: -0.26920578, z: 0.65385675, w: 0.6538565}
-  m_LocalPosition: {x: -0.28404427, y: 0.15499997, z: -0.28163576}
+  m_LocalRotation: {x: -0.32769978, y: -0.19383954, z: 0.7958344, w: 0.47083628}
+  m_LocalPosition: {x: -0.25094175, y: -0.03225267, z: -0.24880397}
   m_LocalScale: {x: 0.005, y: 0.8, z: 0.05}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3158,6 +3247,9 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 4294967295
   m_RendererPriority: 0
   m_Materials:
@@ -3217,13 +3309,13 @@ HingeJoint:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175283248744339003}
+  serializedVersion: 3
   m_ConnectedBody: {fileID: 4122250831610298227}
   m_ConnectedArticulationBody: {fileID: 0}
   m_Anchor: {x: 0, y: -0.5, z: 0}
   m_Axis: {x: 0, y: 0, z: 1}
   m_AutoConfigureConnectedAnchor: 1
   m_ConnectedAnchor: {x: 0.00004768372, y: 0.06833673, z: -0.000027815502}
-  serializedVersion: 2
   m_UseSpring: 0
   m_Spring:
     spring: 0
@@ -3267,8 +3359,8 @@ MonoBehaviour:
     alwaysSendValueChangedEvent: 1
     allowSystemChange: 1
     _value: 0
-    minValue: 0
-    maxValue: 0
+    minValue: -1
+    maxValue: 1
     onValueChanged:
       m_PersistentCalls:
         m_Calls: []
@@ -3277,6 +3369,7 @@ MonoBehaviour:
         m_Calls: []
   enableForces: 1
   forceFactor: 1
+  StrengthMultiplicationFactor: 1
 --- !u!1 &4175286782645329725
 GameObject:
   m_ObjectHideFlags: 0
@@ -3307,8 +3400,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175286782645329725}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.14217849, y: -0.14217913, z: 0.69266534, w: 0.6926653}
-  m_LocalPosition: {x: -0.36765575, y: 0.1818, z: -0.15757322}
+  m_LocalRotation: {x: -0.17414933, y: -0.10051453, z: 0.848392, w: 0.4896937}
+  m_LocalPosition: {x: -0.31936073, y: -0.016306162, z: -0.13687325}
   m_LocalScale: {x: 0.004999999, y: 0.79999995, z: 0.05}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3361,6 +3454,9 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 4294967295
   m_RendererPriority: 0
   m_Materials:
@@ -3420,13 +3516,13 @@ HingeJoint:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175286782645329725}
+  serializedVersion: 3
   m_ConnectedBody: {fileID: 4122250831610298227}
   m_ConnectedArticulationBody: {fileID: 0}
   m_Anchor: {x: 0, y: -0.5, z: 0}
   m_Axis: {x: 0, y: 0, z: 1}
   m_AutoConfigureConnectedAnchor: 1
   m_ConnectedAnchor: {x: 0.000015894573, y: 0.5150021, z: -0.00006357829}
-  serializedVersion: 2
   m_UseSpring: 0
   m_Spring:
     spring: 0
@@ -3470,8 +3566,8 @@ MonoBehaviour:
     alwaysSendValueChangedEvent: 1
     allowSystemChange: 1
     _value: 0
-    minValue: 0
-    maxValue: 0
+    minValue: -1
+    maxValue: 1
     onValueChanged:
       m_PersistentCalls:
         m_Calls: []
@@ -3480,6 +3576,7 @@ MonoBehaviour:
         m_Calls: []
   enableForces: 1
   forceFactor: 1
+  StrengthMultiplicationFactor: 1
 --- !u!1 &4175295641244649651
 GameObject:
   m_ObjectHideFlags: 0
@@ -3593,8 +3690,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175315795595374217}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.39517885, y: -0.3951797, z: 0.58637303, w: 0.58637303}
-  m_LocalPosition: {x: -0.15013194, y: 0.1298, z: -0.37075567}
+  m_LocalRotation: {x: -0.47814286, y: -0.28932965, z: 0.70947915, w: 0.42931002}
+  m_LocalPosition: {x: -0.13463998, y: -0.047041535, z: -0.33250046}
   m_LocalScale: {x: 0.005000001, y: 0.8000002, z: 0.050000004}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3647,6 +3744,9 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 4294967295
   m_RendererPriority: 0
   m_Materials:
@@ -3706,13 +3806,13 @@ HingeJoint:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175315795595374217}
+  serializedVersion: 3
   m_ConnectedBody: {fileID: 4122250831610298227}
   m_ConnectedArticulationBody: {fileID: 0}
   m_Anchor: {x: 0, y: -0.5, z: 0}
   m_Axis: {x: 0, y: 0, z: 1}
   m_AutoConfigureConnectedAnchor: 1
   m_ConnectedAnchor: {x: 0.00004768372, y: -0.35166743, z: 0.000007947287}
-  serializedVersion: 2
   m_UseSpring: 0
   m_Spring:
     spring: 0
@@ -3756,8 +3856,8 @@ MonoBehaviour:
     alwaysSendValueChangedEvent: 1
     allowSystemChange: 1
     _value: 0
-    minValue: 0
-    maxValue: 0
+    minValue: -1
+    maxValue: 1
     onValueChanged:
       m_PersistentCalls:
         m_Calls: []
@@ -3766,6 +3866,7 @@ MonoBehaviour:
         m_Calls: []
   enableForces: 1
   forceFactor: 1
+  StrengthMultiplicationFactor: 1
 --- !u!1 &4175326982759700531
 GameObject:
   m_ObjectHideFlags: 0
@@ -3796,8 +3897,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175326982759700531}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.6926655, y: -0.6926651, z: -0.14217924, w: -0.14217843}
-  m_LocalPosition: {x: 0.36765528, y: 0.1818, z: 0.15757036}
+  m_LocalRotation: {x: -0.8482591, y: -0.48992524, z: -0.17411788, w: -0.10056267}
+  m_LocalPosition: {x: 0.31926584, y: -0.01649797, z: 0.13683128}
   m_LocalScale: {x: 0.004999998, y: 0.7999999, z: 0.05}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3850,6 +3951,9 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 4294967295
   m_RendererPriority: 0
   m_Materials:
@@ -3909,13 +4013,13 @@ HingeJoint:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175326982759700531}
+  serializedVersion: 3
   m_ConnectedBody: {fileID: 4122250831610298227}
   m_ConnectedArticulationBody: {fileID: 0}
   m_Anchor: {x: 0, y: -0.5, z: 0}
   m_Axis: {x: 0, y: 0, z: 1}
   m_AutoConfigureConnectedAnchor: 1
   m_ConnectedAnchor: {x: -0.000031789146, y: 0.51501, z: -0.00006357829}
-  serializedVersion: 2
   m_UseSpring: 0
   m_Spring:
     spring: 0
@@ -3959,8 +4063,8 @@ MonoBehaviour:
     alwaysSendValueChangedEvent: 1
     allowSystemChange: 1
     _value: 0
-    minValue: 0
-    maxValue: 0
+    minValue: -1
+    maxValue: 1
     onValueChanged:
       m_PersistentCalls:
         m_Calls: []
@@ -3969,6 +4073,7 @@ MonoBehaviour:
         m_Calls: []
   enableForces: 1
   forceFactor: 1
+  StrengthMultiplicationFactor: 1
 --- !u!1 &4175360508895970663
 GameObject:
   m_ObjectHideFlags: 0
@@ -3979,8 +4084,9 @@ GameObject:
   m_Component:
   - component: {fileID: 4178119413044032799}
   - component: {fileID: 4093807229825524177}
-  - component: {fileID: 4062770570505320145}
   - component: {fileID: 4175360508895970662}
+  - component: {fileID: 7586887270229956005}
+  - component: {fileID: 1996734714298368912}
   m_Layer: 0
   m_Name: LightningBolt
   m_TagString: Untagged
@@ -4013,7 +4119,8 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: 2c0e7c66169e044f2bc9d914b086e59f, type: 3}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 2c0e7c66169e044f2bc9d914b086e59f, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -4099,35 +4206,6 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 0
---- !u!114 &4062770570505320145
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4175360508895970663}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: daf89196d51fcf24a88bd071f1e59b25, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  Camera: {fileID: 0}
-  UseWorldSpace: 1
-  QualitySetting: 0
-  RenderMode: 1
-  LightningMaterialMesh: {fileID: 2100000, guid: c6b8576004384974191b466f0bdef64b,
-    type: 2}
-  LightningMaterialMeshNoGlow: {fileID: 2100000, guid: db76dde8469c5834887c024ae9f43289,
-    type: 2}
-  LightningTexture: {fileID: 2800000, guid: 51e598d31382bd740958e33ab6c64a66, type: 3}
-  LightningOriginParticleSystem: {fileID: 0}
-  LightningDestinationParticleSystem: {fileID: 0}
-  LightningTintColor: {r: 1, g: 1, b: 1, a: 1}
-  GlowTintColor: {r: 0.1, g: 0.2, b: 1, a: 1}
-  JitterMultiplier: 0
-  Turbulence: 0
-  TurbulenceVelocity: {x: 0, y: 0, z: 0}
-  RenderQueue: -1
 --- !u!114 &4175360508895970662
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4145,6 +4223,136 @@ MonoBehaviour:
   eMax: 3000000
   normalizationFactor: 0.476
   vandeGraaffController: {fileID: 4175150384744776868}
+--- !u!120 &7586887270229956005
+LineRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4175360508895970663}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 0
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 0
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: e06ba9469eab2774f8c96527e1f9982e, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_Positions:
+  - {x: 0, y: 0, z: 0}
+  - {x: 0, y: 0, z: 1}
+  m_Parameters:
+    serializedVersion: 3
+    widthMultiplier: 1
+    widthCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0.07
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    colorGradient:
+      serializedVersion: 2
+      key0: {r: 0.83137256, g: 0.80784315, b: 1, a: 1}
+      key1: {r: 0.83137256, g: 0.80784315, b: 1, a: 1}
+      key2: {r: 0, g: 0, b: 0, a: 0}
+      key3: {r: 0, g: 0, b: 0, a: 0}
+      key4: {r: 0, g: 0, b: 0, a: 0}
+      key5: {r: 0, g: 0, b: 0, a: 0}
+      key6: {r: 0, g: 0, b: 0, a: 0}
+      key7: {r: 0, g: 0, b: 0, a: 0}
+      ctime0: 0
+      ctime1: 65535
+      ctime2: 0
+      ctime3: 0
+      ctime4: 0
+      ctime5: 0
+      ctime6: 0
+      ctime7: 0
+      atime0: 0
+      atime1: 65535
+      atime2: 0
+      atime3: 0
+      atime4: 0
+      atime5: 0
+      atime6: 0
+      atime7: 0
+      m_Mode: 0
+      m_ColorSpace: 0
+      m_NumColorKeys: 2
+      m_NumAlphaKeys: 2
+    numCornerVertices: 0
+    numCapVertices: 0
+    alignment: 0
+    textureMode: 0
+    textureScale: {x: 1, y: 1}
+    shadowBias: 0
+    generateLightingData: 0
+  m_MaskInteraction: 0
+  m_UseWorldSpace: 1
+  m_Loop: 0
+  m_ApplyActiveColorSpace: 1
+--- !u!114 &1996734714298368912
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4175360508895970663}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 946c0a34555a28e438f5da3cf715cd1d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  StartObject: {fileID: 4175405426917517903}
+  StartPosition: {x: 0, y: 0, z: 0}
+  EndObject: {fileID: 4174986216521710947}
+  EndPosition: {x: 0, y: 0, z: 0}
+  Generations: 6
+  Duration: 0.05
+  ChaosFactor: 0.2
+  ManualMode: 1
+  Rows: 1
+  Columns: 1
+  AnimationMode: 3
 --- !u!1 &4175361133556399937
 GameObject:
   m_ObjectHideFlags: 0
@@ -4211,9 +4419,16 @@ MonoBehaviour:
   lineSegmentLength: 0.1
   originOffset: {x: 0, y: 0, z: 0}
   fixClosingAngle: 15
+  StartDrawing:
+    m_PersistentCalls:
+      m_Calls: []
   _lineWidth: 0.04
   fieldStrengthFactor: 10000
   invertDirection: 0
+  minLineSegmentLength: 0.005
+  maxLineSegmentLength: 0.1
+  maxLineSegmentAngleChangeForLengthAdjustment: 10
+  lineSegmentLengthAdjustmentExponent: 3
 --- !u!114 &4175361133556399942
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4333,9 +4548,16 @@ MonoBehaviour:
   lineSegmentLength: 0.1
   originOffset: {x: 0, y: 0, z: 0}
   fixClosingAngle: 15
+  StartDrawing:
+    m_PersistentCalls:
+      m_Calls: []
   _lineWidth: 0.04
   fieldStrengthFactor: 10000
   invertDirection: 0
+  minLineSegmentLength: 0.005
+  maxLineSegmentLength: 0.1
+  maxLineSegmentAngleChangeForLengthAdjustment: 10
+  lineSegmentLengthAdjustmentExponent: 3
 --- !u!114 &4175378696042060360
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4416,9 +4638,16 @@ MonoBehaviour:
   lineSegmentLength: 0.1
   originOffset: {x: 0, y: 0, z: 0}
   fixClosingAngle: 15
+  StartDrawing:
+    m_PersistentCalls:
+      m_Calls: []
   _lineWidth: 0.04
   fieldStrengthFactor: 10000
   invertDirection: 0
+  minLineSegmentLength: 0.005
+  maxLineSegmentLength: 0.1
+  maxLineSegmentAngleChangeForLengthAdjustment: 10
+  lineSegmentLengthAdjustmentExponent: 3
 --- !u!114 &4175384071545403808
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4494,8 +4723,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175413475157520605}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.5000001, y: -0.5, z: 0.5, w: 0.49999994}
-  m_LocalPosition: {x: 0, y: 0.20700002, z: -0.4}
+  m_LocalRotation: {x: -0.61795336, y: -0.3437046, z: 0.617955, w: 0.34370396}
+  m_LocalPosition: {x: 0, y: 0.0028043985, z: -0.34390748}
   m_LocalScale: {x: 0.005, y: 0.8, z: 0.05}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -4548,6 +4777,9 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 4294967295
   m_RendererPriority: 0
   m_Materials:
@@ -4607,13 +4839,13 @@ HingeJoint:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175413475157520605}
+  serializedVersion: 3
   m_ConnectedBody: {fileID: 4122250831610298227}
   m_ConnectedArticulationBody: {fileID: 0}
   m_Anchor: {x: 0, y: -0.5, z: 0}
   m_Axis: {x: 0, y: 0, z: 1}
   m_AutoConfigureConnectedAnchor: 1
   m_ConnectedAnchor: {x: 0, y: 0.9349983, z: 0.000007947287}
-  serializedVersion: 2
   m_UseSpring: 0
   m_Spring:
     spring: 0
@@ -4657,8 +4889,8 @@ MonoBehaviour:
     alwaysSendValueChangedEvent: 1
     allowSystemChange: 1
     _value: 0
-    minValue: 0
-    maxValue: 0
+    minValue: -1
+    maxValue: 1
     onValueChanged:
       m_PersistentCalls:
         m_Calls: []
@@ -4667,6 +4899,7 @@ MonoBehaviour:
         m_Calls: []
   enableForces: 1
   forceFactor: 1
+  StrengthMultiplicationFactor: 1
 --- !u!1 &4175496803045342913
 GameObject:
   m_ObjectHideFlags: 0
@@ -4733,9 +4966,16 @@ MonoBehaviour:
   lineSegmentLength: 0.1
   originOffset: {x: 0, y: 0, z: 0}
   fixClosingAngle: 15
+  StartDrawing:
+    m_PersistentCalls:
+      m_Calls: []
   _lineWidth: 0.04
   fieldStrengthFactor: 10000
   invertDirection: 0
+  minLineSegmentLength: 0.005
+  maxLineSegmentLength: 0.1
+  maxLineSegmentAngleChangeForLengthAdjustment: 10
+  lineSegmentLengthAdjustmentExponent: 3
 --- !u!114 &4175496803045342918
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4816,9 +5056,16 @@ MonoBehaviour:
   lineSegmentLength: 0.1
   originOffset: {x: 0, y: 0, z: 0}
   fixClosingAngle: 15
+  StartDrawing:
+    m_PersistentCalls:
+      m_Calls: []
   _lineWidth: 0.04
   fieldStrengthFactor: 10000
   invertDirection: 0
+  minLineSegmentLength: 0.005
+  maxLineSegmentLength: 0.1
+  maxLineSegmentAngleChangeForLengthAdjustment: 10
+  lineSegmentLengthAdjustmentExponent: 3
 --- !u!114 &4175575001132968690
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4863,8 +5110,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175625188984119703}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.7071068, w: 0.7071067}
-  m_LocalPosition: {x: -0.4, y: 0.20700002, z: 0}
+  m_LocalRotation: {x: -0.00000037583388, y: 0.00000013704569, z: 0.87392825, w: 0.48605502}
+  m_LocalPosition: {x: -0.34391546, y: 0.0028176308, z: 0.00000023841858}
   m_LocalScale: {x: 0.005, y: 0.8, z: 0.05}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -4917,6 +5164,9 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 4294967295
   m_RendererPriority: 0
   m_Materials:
@@ -4976,13 +5226,13 @@ HingeJoint:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175625188984119703}
+  serializedVersion: 3
   m_ConnectedBody: {fileID: 4122250831610298227}
   m_ConnectedArticulationBody: {fileID: 0}
   m_Anchor: {x: 0, y: -0.5, z: 0}
   m_Axis: {x: 0, y: 0, z: 1}
   m_AutoConfigureConnectedAnchor: 1
   m_ConnectedAnchor: {x: 0, y: 0.9349983, z: 0.000007947287}
-  serializedVersion: 2
   m_UseSpring: 0
   m_Spring:
     spring: 0
@@ -5026,8 +5276,8 @@ MonoBehaviour:
     alwaysSendValueChangedEvent: 1
     allowSystemChange: 1
     _value: 0
-    minValue: 0
-    maxValue: 0
+    minValue: -1
+    maxValue: 1
     onValueChanged:
       m_PersistentCalls:
         m_Calls: []
@@ -5036,6 +5286,7 @@ MonoBehaviour:
         m_Calls: []
   enableForces: 1
   forceFactor: 1
+  StrengthMultiplicationFactor: 1
 --- !u!1 &4175668756840977541
 GameObject:
   m_ObjectHideFlags: 0
@@ -5099,8 +5350,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175669684839123745}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.58637327, y: 0.58637303, z: 0.3951797, w: 0.39517868}
-  m_LocalPosition: {x: 0.15013385, y: 0.1298, z: 0.3707571}
+  m_LocalRotation: {x: 0.70662266, y: 0.4341354, z: 0.4759885, w: 0.292653}
+  m_LocalPosition: {x: 0.13369894, y: -0.052007437, z: 0.33029258}
   m_LocalScale: {x: 0.005000001, y: 0.8000001, z: 0.050000012}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -5153,6 +5404,9 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 4294967295
   m_RendererPriority: 0
   m_Materials:
@@ -5212,13 +5466,13 @@ HingeJoint:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4175669684839123745}
+  serializedVersion: 3
   m_ConnectedBody: {fileID: 4122250831610298227}
   m_ConnectedArticulationBody: {fileID: 0}
   m_Anchor: {x: 0, y: -0.5, z: 0}
   m_Axis: {x: 0, y: 0, z: 1}
   m_AutoConfigureConnectedAnchor: 1
   m_ConnectedAnchor: {x: 0.000007947287, y: -0.35165948, z: 0.000039736435}
-  serializedVersion: 2
   m_UseSpring: 0
   m_Spring:
     spring: 0
@@ -5262,8 +5516,8 @@ MonoBehaviour:
     alwaysSendValueChangedEvent: 1
     allowSystemChange: 1
     _value: 0
-    minValue: 0
-    maxValue: 0
+    minValue: -1
+    maxValue: 1
     onValueChanged:
       m_PersistentCalls:
         m_Calls: []
@@ -5272,6 +5526,7 @@ MonoBehaviour:
         m_Calls: []
   enableForces: 1
   forceFactor: 1
+  StrengthMultiplicationFactor: 1
 --- !u!1 &4175809623024660747
 GameObject:
   m_ObjectHideFlags: 0
@@ -5338,9 +5593,16 @@ MonoBehaviour:
   lineSegmentLength: 0.1
   originOffset: {x: 0, y: 0, z: 0}
   fixClosingAngle: 15
+  StartDrawing:
+    m_PersistentCalls:
+      m_Calls: []
   _lineWidth: 0.04
   fieldStrengthFactor: 10000
   invertDirection: 0
+  minLineSegmentLength: 0.005
+  maxLineSegmentLength: 0.1
+  maxLineSegmentAngleChangeForLengthAdjustment: 10
+  lineSegmentLengthAdjustmentExponent: 3
 --- !u!114 &4175809623024660744
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5421,9 +5683,16 @@ MonoBehaviour:
   lineSegmentLength: 0.1
   originOffset: {x: 0, y: 0, z: 0}
   fixClosingAngle: 15
+  StartDrawing:
+    m_PersistentCalls:
+      m_Calls: []
   _lineWidth: 0.04
   fieldStrengthFactor: 10000
   invertDirection: 0
+  minLineSegmentLength: 0.005
+  maxLineSegmentLength: 0.1
+  maxLineSegmentAngleChangeForLengthAdjustment: 10
+  lineSegmentLengthAdjustmentExponent: 3
 --- !u!114 &4175813239859029598
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5543,6 +5812,9 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 4294967295
   m_RendererPriority: 0
   m_Materials:
@@ -7411,6 +7683,7 @@ MonoBehaviour:
         m_Calls: []
   enableForces: 0
   forceFactor: 0.5
+  StrengthMultiplicationFactor: 1
 --- !u!135 &4176985436349302017
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -7512,6 +7785,9 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 4294967295
   m_RendererPriority: 0
   m_Materials:
@@ -7623,7 +7899,7 @@ Rigidbody:
   m_UseGravity: 0
   m_IsKinematic: 1
   m_Interpolate: 0
-  m_Constraints: 0
+  m_Constraints: 118
   m_CollisionDetection: 0
 --- !u!114 &4177023945950991686
 MonoBehaviour:
@@ -7726,6 +8002,9 @@ MeshRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 2
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 4294967295
   m_RendererPriority: 0
   m_Materials:
@@ -7836,15 +8115,15 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2339602, guid: 7c5162e9b880445dea8aa174475e453d, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 82b229f63d7fd0847aef675ddcc5aa95, type: 2}
     - target: {fileID: 2367834, guid: 7c5162e9b880445dea8aa174475e453d, type: 3}
-      propertyPath: m_Materials.Array.data[1]
+      propertyPath: 'm_Materials.Array.data[1]'
       value: 
       objectReference: {fileID: 2100000, guid: 82b229f63d7fd0847aef675ddcc5aa95, type: 2}
     - target: {fileID: 2379536, guid: 7c5162e9b880445dea8aa174475e453d, type: 3}
-      propertyPath: m_Materials.Array.data[0]
+      propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: b180a087b6f40a94387c4b1cffb232a7, type: 2}
     - target: {fileID: 11481412, guid: 7c5162e9b880445dea8aa174475e453d, type: 3}
