@@ -47,12 +47,13 @@ namespace Maroon.ComputerScience.NetworkSimulator {
             return port;
         }
 
-        void Start() {
+        private void Start() {
             plane = new Plane(Vector3.up, transform.position);
             kitPosition = transform.position;
             addCableScript = FindObjectOfType<AddCableScript>();
             selectionObjectColor = selectionObject.material.color;
         }
+
         private void Update() {
             if(!SimulationController.Instance.SimulationRunning) {
                 return;
@@ -62,6 +63,7 @@ namespace Maroon.ComputerScience.NetworkSimulator {
                 StartCoroutine(ProcessQueue());
             }
         }
+
         protected abstract void OnAddedToNetwork();
 
         private void OnMouseDown() {
@@ -75,7 +77,7 @@ namespace Maroon.ComputerScience.NetworkSimulator {
             offset = transform.position - ray.GetPoint(distance);
         }
 
-        void OnMouseDrag() {
+        private void OnMouseDrag() {
             if(addCableScript.IsAddingCable || !NetworkSimulationController.Instance.NetworkInteractionEnabled) {
                 return;
             }

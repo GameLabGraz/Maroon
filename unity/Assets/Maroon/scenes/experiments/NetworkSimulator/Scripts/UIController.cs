@@ -72,7 +72,7 @@ namespace Maroon.ComputerScience.NetworkSimulator {
 
         public DialogueManager DialogueManager { get; private set; }
 
-        void Start() {
+        private void Start() {
             HideDeviceOptions();
             HidePacketInfo();
             DialogueManager = FindObjectOfType<DialogueManager>();

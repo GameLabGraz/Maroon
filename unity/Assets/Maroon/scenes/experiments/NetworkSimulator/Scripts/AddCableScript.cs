@@ -15,7 +15,7 @@ namespace Maroon.ComputerScience.NetworkSimulator {
 
         private NetworkDevice firstNetworkDevice;
 
-        void Start() {
+        private void Start() {
             meshRenderer = GetComponent<MeshRenderer>();
             defaultColor = meshRenderer.material.color;
         }

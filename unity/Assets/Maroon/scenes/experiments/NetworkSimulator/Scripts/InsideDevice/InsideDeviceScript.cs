@@ -52,7 +52,7 @@ namespace Maroon.ComputerScience.NetworkSimulator {
             }
         }
 
-        void Start() {
+        private void Start() {
             WorkingPlane = new Plane(Vector3.forward, queue.position);
             portWorkingPlanePositions = new Vector3[Ports.Length];
             for(int i = 0; i < Ports.Length; i++) {
@@ -60,7 +60,7 @@ namespace Maroon.ComputerScience.NetworkSimulator {
             }
         }
 
-        void Update() {
+        private void Update() {
             if(!SimulationController.Instance.SimulationRunning || device == null) {
                 return;
             }
@@ -94,7 +94,7 @@ namespace Maroon.ComputerScience.NetworkSimulator {
             }
         }
 
-        void MoveToQueue(InsidePacket packet, int index) {
+        private void MoveToQueue(InsidePacket packet, int index) {
             var queueIndex = queuedPackets.Count + index;
             if(queueIndex > maxQueueLength) {
                 queueIndex = maxQueueLength;
@@ -117,13 +117,13 @@ namespace Maroon.ComputerScience.NetworkSimulator {
             }
         }
 
-        void UpdateQueuePosition(InsidePacket packet, int index) {
+        private void UpdateQueuePosition(InsidePacket packet, int index) {
             packet.IsDraggable = Mode != DeviceMode.Hub && index == 0;
             var targetPosition = queue.position - index * queuePacketDistance * queue.right;
             packet.MoveTowards(targetPosition, packetSpeed * Time.deltaTime);
         }
 
-        void MoveOutgoing(InsidePacket packet) {
+        private void MoveOutgoing(InsidePacket packet) {
             var targetOnWorkingPlane = portWorkingPlanePositions[Array.IndexOf(Ports, packet.TargetPort)];
             var distanceToTargetOnWorkingPlane = Vector3.Distance(packet.Position, targetOnWorkingPlane);
             var distanceToPort = Vector3.Distance(packet.Position, packet.TargetPort.Position);
@@ -140,7 +140,7 @@ namespace Maroon.ComputerScience.NetworkSimulator {
             }
         }
 
-        void MoveHubPackets() {
+        private void MoveHubPackets() {
             var incoming = incomingPackets.ToList();
             var hubP = hubPackets.ToList();
             var outgoing = outgoingPackets.ToList();

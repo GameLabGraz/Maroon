@@ -4,13 +4,13 @@ using UnityEngine;
 namespace Maroon.ComputerScience.NetworkSimulator {
     public class CameraScript : MonoBehaviour {
 
-        enum CameraMode {
+        private enum CameraMode {
             Network,
             InsideDevice,
             Computer
         }
 
-        struct CameraPosition {
+        private struct CameraPosition {
             public bool canMove;
             public bool canZoom;
             public bool canPanAndTilt;
@@ -58,13 +58,13 @@ namespace Maroon.ComputerScience.NetworkSimulator {
         private CameraPosition currentCameraPosition;
         private Vector3 prevNetworkViewPosition;
 
-        void Start() {
+        private void Start() {
             mainCamera = Camera.main;
             currentCameraMode = CameraMode.Network;
             currentCameraPosition = NetworkView;
         }
 
-        void Update() {
+        private void Update() {
             if(currentCameraPosition.canMove) {
                 Move();
             }
